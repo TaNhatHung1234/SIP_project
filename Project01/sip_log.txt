@@ -1,0 +1,12 @@
+[Wed Aug  5 14:42:07 2026
+] INVITE
+[Wed Aug  5 14:42:07 2026
+] 180 Ringing
+[Wed Aug  5 19:03:17 2026
+] INVITE
+[Wed Aug  5 19:03:17 2026
+] 180 Ringing
+[Wed Aug  5 19:03:30 2026
+] 200 OK
+[Wed Aug  5 19:03:30 2026
+] ACK
